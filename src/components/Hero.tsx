@@ -1,5 +1,6 @@
-
 import { ArrowDown, Github, Linkedin } from "lucide-react";
+
+const linkedinUrl = "https://www.linkedin.com/in/lu%C3%ADs-henrique-a23bb1287/";
 
 export default function Hero() {
   return (
@@ -7,7 +8,7 @@ export default function Hero() {
       <div className="hero-content">
         <span className="availability">
           <span className="availability-dot"></span>
-          ESTUDANTE DE ADS
+          ABERTO A OPORTUNIDADES EM TECNOLOGIA
         </span>
 
         <p className="hero-greeting">Olá, meu nome é Luis Henrique.</p>
@@ -21,9 +22,10 @@ export default function Hero() {
         </h1>
 
         <p className="hero-description">
-          Estudante de Análise e Desenvolvimento de Sistemas,
-          com foco em desenvolvimento de software, Java,
-          orientação a objetos e construção de aplicações.
+          Estudante de Análise e Desenvolvimento de Sistemas, com experiência
+          prática em projetos web, APIs e aplicações mobile. Tenho interesse
+          em desenvolvimento de software, lógica de programação e construção
+          de soluções que resolvam problemas reais.
         </p>
 
         <div className="hero-buttons">
@@ -32,20 +34,22 @@ export default function Hero() {
             <ArrowDown size={17} />
           </a>
 
-          <a href="https://github.com/LuisHeenrique"
-             target="_blank"
-             rel="noreferrer"
-             className="btn-secondary">
+          <a
+            href="https://github.com/LuisHeenrique"
+            target="_blank"
+            rel="noreferrer"
+            className="btn-secondary"
+          >
             <Github size={18} />
             GitHub
           </a>
         </div>
 
         <div className="hero-social">
-          <a href="https://github.com/LuisHeenrique" target="_blank" rel="noreferrer">
+          <a href="https://github.com/LuisHeenrique" target="_blank" rel="noreferrer" aria-label="GitHub">
             <Github size={20} />
           </a>
-          <a href="#" aria-label="LinkedIn">
+          <a href={linkedinUrl} target="_blank" rel="noreferrer" aria-label="LinkedIn">
             <Linkedin size={20} />
           </a>
         </div>
@@ -67,9 +71,9 @@ export default function Hero() {
             <p className="indent">studying: <span className="code-green">"ADS"</span>,</p>
             <p className="indent">focus: [</p>
             <p className="indent-2"><span className="code-orange">"Java"</span>,</p>
-            <p className="indent-2"><span className="code-orange">"Spring Boot"</span>,</p>
-            <p className="indent-2"><span className="code-orange">".NET"</span>,</p>
-            <p className="indent-2"><span className="code-orange">"React"</span></p>
+            <p className="indent-2"><span className="code-orange">"C# / .NET"</span>,</p>
+            <p className="indent-2"><span className="code-orange">"Kotlin"</span>,</p>
+            <p className="indent-2"><span className="code-orange">"React / TypeScript"</span></p>
             <p className="indent">]</p>
             <p>{"};"}</p>
           </div>
