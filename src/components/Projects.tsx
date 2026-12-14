@@ -1,5 +1,5 @@
 
-import { ExternalLink, Code2, Globe } from "lucide-react";
+import { Github, ExternalLink, Code2, Globe } from "lucide-react";
 
 const projects = [
   {
@@ -64,6 +64,13 @@ export default function Projects() {
             </div>
 
             <div className="project-actions">
+              {!project.website && (
+                <a href={project.github} target="_blank" rel="noreferrer">
+                  <Github size={17} />
+                  Código
+                  <ExternalLink size={15} />
+                </a>
+              )}
               {project.website && (
                 <a href={project.website} target="_blank" rel="noreferrer">
                   <Globe size={17} />
